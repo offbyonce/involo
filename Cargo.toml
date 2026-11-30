@@ -80,7 +80,7 @@ tauri-plugin-single-instance = "2.5.5"
 # Testing
 insta = { version = "1.49", features = ["json"] }
 proptest = "1.12"
-rstest = "0.28"
+rstest = "0.29"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
